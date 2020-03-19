@@ -82,7 +82,7 @@
  | TSST     | 4                   | :heavy_check_mark: |
  | TYER     | 3                   | :heavy_check_mark: |
  | TXXX     | 3, 4                | :heavy_check_mark: |
- | UFID     | 3, 4                | :x:                |
+ | UFID     | 3, 4                | :heavy_check_mark: |
  | USER     | 3, 4                | :x:                |
  | USLT     | 3, 4                | :heavy_check_mark: |
  | WCOM     | 3, 4                | :heavy_check_mark: |
