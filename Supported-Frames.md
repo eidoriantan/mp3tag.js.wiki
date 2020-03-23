@@ -11,7 +11,7 @@
  | EQU2     | 4                   | :x:                |
  | EQUA     | 3                   | :x:                |
  | ETCO     | 3, 4                | :x:                |
- | GEOB     | 3, 4                | :x:                |
+ | GEOB     | 3, 4                | :heavy_check_mark: |
  | GRID     | 3, 4                | :x:                |
  | IPLS     | 3                   | :heavy_check_mark: |
  | LINK     | 3, 4                | :x:                |
@@ -83,7 +83,7 @@
  | TYER     | 3                   | :heavy_check_mark: |
  | TXXX     | 3, 4                | :heavy_check_mark: |
  | UFID     | 3, 4                | :heavy_check_mark: |
- | USER     | 3, 4                | :x:                |
+ | USER     | 3, 4                | :heavy_check_mark: |
  | USLT     | 3, 4                | :heavy_check_mark: |
  | WCOM     | 3, 4                | :heavy_check_mark: |
  | WCOP     | 3, 4                | :heavy_check_mark: |
