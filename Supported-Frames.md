@@ -17,7 +17,7 @@
  | LINK     | 3, 4                | :x:                |
  | MCDI     | 3, 4                | :x:                |
  | MLLT     | 3, 4                | :x:                |
- | OWNE     | 3, 4                | :x:                |
+ | OWNE     | 3, 4                | :heavy_check_mark: |
  | PRIV     | 3, 4                | :x:                |
  | PCNT     | 3, 4                | :x:                |
  | POPM     | 3, 4                | :x:                |
