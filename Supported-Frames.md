@@ -28,7 +28,7 @@
  | RVRB     | 3, 4                | :x:                |
  | SEEK     | 4                   | :heavy_check_mark: |
  | SIGN     | 4                   | :x:                |
- | SYLT     | 3, 4                | :x:                |
+ | SYLT     | 3, 4                | :heavy_check_mark: |
  | SYTC     | 3, 4                | :x:                |
  | TALB     | 3, 4                | :heavy_check_mark: |
  | TBPM     | 3, 4                | :heavy_check_mark: |
