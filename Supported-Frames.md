@@ -27,7 +27,7 @@
  | RVAD     | 3                   | :x:                |
  | RVRB     | 3, 4                | :x:                |
  | SEEK     | 4                   | :heavy_check_mark: |
- | SIGN     | 4                   | :x:                |
+ | SIGN     | 4                   | :heavy_check_mark: |
  | SYLT     | 3, 4                | :heavy_check_mark: |
  | SYTC     | 3, 4                | :x:                |
  | TALB     | 3, 4                | :heavy_check_mark: |
