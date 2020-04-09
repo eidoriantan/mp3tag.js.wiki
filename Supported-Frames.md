@@ -15,7 +15,7 @@
  | GRID     | 3, 4                | :x:                |
  | IPLS     | 3                   | :heavy_check_mark: |
  | LINK     | 3, 4                | :x:                |
- | MCDI     | 3, 4                | :x:                |
+ | MCDI     | 3, 4                | :heavy_check_mark: |
  | MLLT     | 3, 4                | :x:                |
  | OWNE     | 3, 4                | :heavy_check_mark: |
  | PRIV     | 3, 4                | :heavy_check_mark: |
