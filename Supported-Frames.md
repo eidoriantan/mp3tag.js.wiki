@@ -29,7 +29,7 @@
  | SEEK     | 4                   | :heavy_check_mark: |
  | SIGN     | 4                   | :heavy_check_mark: |
  | SYLT     | 3, 4                | :heavy_check_mark: |
- | SYTC     | 3, 4                | :x:                |
+ | SYTC     | 3, 4                | :heavy_check_mark: |
  | TALB     | 3, 4                | :heavy_check_mark: |
  | TBPM     | 3, 4                | :heavy_check_mark: |
  | TCOM     | 3, 4                | :heavy_check_mark: |
